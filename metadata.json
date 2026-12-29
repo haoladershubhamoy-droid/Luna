@@ -1,0 +1,6 @@
+{
+  "name": "NeuronLab — Learn How Neural Networks Learn",
+  "description": "An interactive three-step visual sandbox and live explainer that shows how a neural network guesses, checks its mistakes, and tweaks its weights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
